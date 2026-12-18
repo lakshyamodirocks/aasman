@@ -2,7 +2,8 @@
 
 [![ci](https://github.com/lakshyamodirocks/aasman/actions/workflows/ci.yml/badge.svg)](https://github.com/lakshyamodirocks/aasman/actions/workflows/ci.yml) · [Site](https://lakshyamodirocks.github.io/aasman/) · [How it works](docs/ARCHITECTURE.md) · [Trust](docs/TRUST.md) · [FAQ](docs/FAQ.md) · [Roadmap](docs/ROADMAP.md) · [Hands](docs/HANDS.md) · [Pairing](docs/PAIRING.md) · [Every switch](docs/FLAGS.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
-> **Status, 18 Dec 2026.** Beta. Private until this week; one maintainer; CI green on Linux, macOS and Windows; 97 golden tests + an adversarial suite. What exists, what stopped, and what comes next: [DOSSIER.md](DOSSIER.md) and [docs/ROADMAP.md](docs/ROADMAP.md). Issues and pull requests are answered.
+> **What this is, in one line.** The part of a three-part goal that runs today: a personal AI on the device you already own. The whole goal, the other two parts ([Morph](https://github.com/lakshyamodirocks/Morph), a developmental mind) and how they connect: [VISION.md](VISION.md).
+> **Status, 18 Dec 2026.** First public release v0.9.0-beta. One maintainer. CI green on Linux, macOS, Windows. Roadmap 12 of 21 done ([docs/ROADMAP.md](docs/ROADMAP.md)). What stopped it for three months and what comes next: [DOSSIER.md](DOSSIER.md). Issues are answered.
 
 **Free AI on your own device — phone or PC. One program, one file. No account needed. Your data stays with you.**
 
