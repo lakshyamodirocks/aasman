@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/lakshyamodirocks/aasman/actions/workflows/ci.yml/badge.svg)](https://github.com/lakshyamodirocks/aasman/actions/workflows/ci.yml) · [Site](https://lakshyamodirocks.github.io/aasman/) · [How it works](docs/ARCHITECTURE.md) · [Trust](docs/TRUST.md) · [FAQ](docs/FAQ.md) · [Roadmap](docs/ROADMAP.md) · [Hands](docs/HANDS.md) · [Pairing](docs/PAIRING.md) · [Every switch](docs/FLAGS.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
+> **Status, 18 Dec 2026.** Beta. Private until this week; one maintainer; CI green on Linux, macOS and Windows; 97 golden tests + an adversarial suite. What exists, what stopped, and what comes next: [DOSSIER.md](DOSSIER.md) and [docs/ROADMAP.md](docs/ROADMAP.md). Issues and pull requests are answered.
+
 **Free AI on your own device — phone or PC. One program, one file. No account needed. Your data stays with you.**
 
 Aasmaan is one Python program (`ai.py`, ~6,350 lines, stdlib only, read it in any editor — see *Why one file* below) plus 19 expert "packs" (plain Markdown: 18 specialists and one for the product itself, generated from these docs at build so it can explain itself offline), a small web panel, and the installers. It runs a local model through Ollama and, only if *you* add a key, free cloud tiers. No telemetry. No server. Nothing phones home. The **same `ai`** runs on Android (Termux), Linux, macOS and Windows; the installer adapts to the device instead of asking the device to adapt to it.
