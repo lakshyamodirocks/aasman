@@ -18,7 +18,7 @@ Two commitments from that document shape everything below. First, information is
 |---|---|---|---|
 | 1. The assistant that runs today | [aasman](https://github.com/lakshyamodirocks/aasman) (this repo, primary) | One Python file, standard library only. A local model through Ollama, or a cloud key only if the owner adds one. Outbound text scrubbed of identifiers; every call logged where the owner can read it. Installers for Android (Termux), Linux, macOS, Windows that ask before each step. | Complete first release (v0.9.0-beta). CI green on Linux, macOS, Windows. Roadmap: 12 of 21 items done. |
 | 2. The host where authority lives | [Morph](https://github.com/lakshyamodirocks/Morph) | An Android runtime and workspace in Kotlin where the model is one interchangeable provider and Morph itself owns authority, capabilities, memory, operations and the audit trail. Its constitution: every capability passes an authorization manager; destructive operations need explicit approval; every mutable operation records before and after states; no vendor is hard-coded. | Scaffold: 70 Kotlin files, about 11,700 lines, 61 unit tests. It has not yet been run on a device. |
-| 3. The mind that develops | not yet a repository | The research programme from the founding document: epistemic status on every representation, reflection and revision as first-class operations, argument as a development mechanism. | Design notes only. It starts as experiments inside part 1 and part 2 once they are solid. |
+| 3. The mind that develops | [docs/DEVELOPMENTAL-MIND.md](docs/DEVELOPMENTAL-MIND.md) in this repo | The research programme from the founding document (sections 1 to 25 survive, published as written): epistemic status on every representation, impact radius, curiosity, argument as a development mechanism, a self-model, the memory rule, values that are explicit and revisable. | The question is on record; nothing is implemented. First experiments: label every memory entry in Aasmaan with told / observed / inferred / believed / rejected, and let the assistant disagree and say why. |
 
 How they connect: part 1 is the thing a person can use this week. Part 2 is the structure part 1 grows into on a phone, where "the model never holds authority" is enforced by code rather than by convention. Part 3 is why both exist. Nothing in part 1 or 2 is thrown away when part 3 begins; they are the body it will run in.
 
@@ -32,7 +32,7 @@ How they connect: part 1 is the thing a person can use this week. Part 2 is the 
 
 ## The next thirty days
 
-Kept in each repository's roadmap. For part 1: a first run with a real user on Windows, keys in the OS keychain, family profiles on shared phones, a package install, weekly tagged releases, issues answered the same day. For part 2: build and run on one device, one real capability end to end (torch or files) through the full authorization path, and a written gap list. For part 3: nothing yet; read, and keep the notes.
+Kept in each repository's roadmap. For part 1: a first run with a real user on Windows, keys in the OS keychain, family profiles on shared phones, a package install, weekly tagged releases, issues answered the same day. For part 2: build and run on one device, one real capability end to end (torch or files) through the full authorization path, and a written gap list. For part 3: one experiment inside part 1, the epistemic label on memory entries, written up as a test before any code.
 
 ## Working rules
 
